@@ -7,3 +7,16 @@ dialog{padding:0;border:none;width:100%;height:100%;max-height:100%;max-width:10
 h1{letter-spacing:-.038em}#space small{font-size:14px}#space{user-select:none}#space small{pointer-events:none}html[dir=rtl] .close{right:auto;left:4vw}html[dir=rtl] #space small{direction:rtl}#gallery.list figure{width:100%}#gallery.list img{aspect-ratio:1.8} @media(max-width:420px){#steps button{width:14px}#angles{gap:6px}#angles img{min-width:58px}}
 
 footer .contact-links{display:flex;flex-wrap:wrap;gap:20px 32px;margin:-3vw 0 4vw}footer .contact-links a:hover{text-decoration:underline} @media(max-width:760px){footer .contact-links{margin:-30px 0 35px;gap:16px 20px}footer div:last-child{gap:16px;flex-wrap:wrap}}
+
+/* Arabic editorial typography: self-hosted SIL OFL IBM Plex Sans Arabic. */
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("font/ibm-plex-arabic-regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Arabic";src:url("font/ibm-plex-arabic-medium.ttf") format("truetype");font-style:normal;font-weight:500;font-display:swap}
+html[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.65}
+html[dir=rtl] :is(h1,h2,strong,.tag,small,.scroll,#drawer a){font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif!important;letter-spacing:0!important}
+html[dir=rtl] :is(h1,h2,#drawer a){font-weight:500;line-height:1.25!important}
+html[dir=rtl] h1{font-size:clamp(42px,6.7vw,115px)}
+html[dir=rtl] h2{font-size:clamp(38px,5.7vw,88px)}
+html[dir=rtl] #gallery strong{font-weight:500;line-height:1.4!important}
+html[dir=rtl] p{line-height:1.85}
+html[dir=rtl] .tag{font-size:14px;font-weight:500}
+@media(max-width:760px){html[dir=rtl] h1{font-size:clamp(38px,10vw,68px)}html[dir=rtl] h2{font-size:clamp(34px,8.5vw,52px)}}
